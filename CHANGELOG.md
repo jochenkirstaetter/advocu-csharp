@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.2] - 2026-12-20
+
+### Changed
+- Upgraded `Microsoft.Extensions.DependencyInjection`, `Microsoft.Extensions.Hosting`, `Microsoft.Extensions.Http`, and `System.Text.Json` from `11.0.0` to `11.0.1`.
+- Upgraded `ModelContextProtocol` and `ModelContextProtocol.AspNetCore` from `2.4.1` to `2.5.0`.
+- Upgraded `OpenTelemetry.Exporter.OpenTelemetryProtocol`, `OpenTelemetry.Extensions.Hosting`, and `OpenTelemetry.Instrumentation.Http` from `1.21.0` to `1.22.0`.
+
 ## [0.7.1] - 2026-12-07
 
 ### Changed
